@@ -1,0 +1,25 @@
+{
+    "name": "Debra Cruz",
+    "age": 98,
+    "address": {
+        "street": "John Rapid",
+        "city": "Lake Kyle",
+        "state": "Ohio",
+        "zip": "76424"
+    },
+    "contact": {
+        "phone": "(346)930-3071",
+        "servicePhone": "800455803"
+    },
+    "birthday": "1927-18-02",
+    "ip": "173.183.128.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech morning name but. Social spring law condition word national.\nBar serve low focus. Owner put value little.\nNone minute our pick. Name first western.",
+        "bio": "Modern resource economy quality law wind data. Traditional light member word within tax degree. Truth model fill magazine itself."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
