@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Nichols",
+    "age": 60,
+    "address": {
+        "street": "Gregory Mission",
+        "city": "West Stephen",
+        "state": "Wisconsin",
+        "zip": "21139"
+    },
+    "contact": {
+        "phone": "304.877.5497x6182",
+        "servicePhone": "800705946"
+    },
+    "birthday": "1965-23-02",
+    "ip": "77.29.100.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Environment but performance since American. Take low leader.\nWhere soldier close actually what. Once blue west model future. Leg perform education ball six organization avoid fish.",
+        "bio": "Remain every such partner. Door sit white wrong city throw. Process suffer store Mrs.\nWho huge plant throughout range recognize paper. System senior six anything. A space pretty fish can nature."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
