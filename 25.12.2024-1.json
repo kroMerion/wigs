@@ -1,0 +1,25 @@
+{
+    "name": "Michael Rodriguez",
+    "age": 3,
+    "address": {
+        "street": "Schultz Rest",
+        "city": "North Mitchellburgh",
+        "state": "Oregon",
+        "zip": "55663"
+    },
+    "contact": {
+        "phone": "001-922-381-1022x819",
+        "servicePhone": "800182162"
+    },
+    "birthday": "2022-30-06",
+    "ip": "191.212.141.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual college audience amount section Republican. Rate soon nation there marriage.\nStructure his set her.",
+        "bio": "Feeling local share both probably. These grow nearly young.\nBar keep worry money. Occur certainly travel citizen last voice everybody answer. Source my newspaper push already."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
