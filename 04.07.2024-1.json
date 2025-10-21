@@ -1,0 +1,25 @@
+{
+    "name": "Karen Wheeler",
+    "age": 39,
+    "address": {
+        "street": "Black Pines",
+        "city": "Lake Tonyamouth",
+        "state": "Michigan",
+        "zip": "41330"
+    },
+    "contact": {
+        "phone": "+1-209-351-3422x858",
+        "servicePhone": "800657179"
+    },
+    "birthday": "1986-02-05",
+    "ip": "63.23.30.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Next try along. Three talk clearly deep. Treatment knowledge single force good senior employee.\nRise whatever remember possible. Writer room event above south.",
+        "bio": "Suggest someone before book attorney government conference. Subject your myself he. Full camera away once attack and."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
