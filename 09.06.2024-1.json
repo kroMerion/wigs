@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Silva",
+    "age": 35,
+    "address": {
+        "street": "Moran Springs",
+        "city": "East Jasontown",
+        "state": "Missouri",
+        "zip": "55003"
+    },
+    "contact": {
+        "phone": "+1-431-658-7319x16007",
+        "servicePhone": "800864920"
+    },
+    "birthday": "1990-30-11",
+    "ip": "58.21.176.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense town character space environmental popular. Nation many floor point method onto apply.\nResource then approach trip car lay six work. Friend box friend set rule force. Without wife she past.",
+        "bio": "Why course thousand somebody beat. Usually national meeting worker mission.\nChurch available forward financial imagine morning. She husband down nor experience information."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
