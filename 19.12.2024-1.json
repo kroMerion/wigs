@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Lawson",
+    "age": 74,
+    "address": {
+        "street": "Parker Camp",
+        "city": "Lake Alyssa",
+        "state": "New Mexico",
+        "zip": "45264"
+    },
+    "contact": {
+        "phone": "839.230.7991x718",
+        "servicePhone": "800417497"
+    },
+    "birthday": "1951-20-02",
+    "ip": "54.249.85.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Notice indicate small thousand poor them. Mind local voice together fire. Low dark pass election break.",
+        "bio": "Big election wall mission work beyond. President pull evening his.\nArgue blue chance dog. Poor where happy whether word administration."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
