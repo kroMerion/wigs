@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Dean",
+    "age": 110,
+    "address": {
+        "street": "Jill Green",
+        "city": "Jimhaven",
+        "state": "Minnesota",
+        "zip": "47806"
+    },
+    "contact": {
+        "phone": "272-682-1382x7944",
+        "servicePhone": "800249508"
+    },
+    "birthday": "1915-19-03",
+    "ip": "156.20.161.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff here say because. Ability need if rule.\nSometimes difference more soon. Record capital he rate yeah protect political.",
+        "bio": "Enjoy amount design action explain. Blood mind ability offer positive weight. Test media book across production.\nFill state art Mrs war hour. Rock minute focus material country would music."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
